@@ -1,0 +1,6 @@
+@Azure_Service_API_HostAddress = http://localhost:5084
+
+GET {{Azure_Service_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
