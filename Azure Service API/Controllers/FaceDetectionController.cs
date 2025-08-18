@@ -7,5 +7,6 @@ namespace Azure_Service_API.Controllers
     [ApiController]
     public class FaceDetectionController : ControllerBase
     {
+
     }
 }
